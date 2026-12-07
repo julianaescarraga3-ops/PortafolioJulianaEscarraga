@@ -1,11 +1,214 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Juliana Escarraga | Desarrolladora web Full Stack Junior</title>
+  <meta name="description" content="Portafolio de Juliana Lorena Escarraga Caicedo, desarrolladora web Full Stack Junior en Bogotá.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  
+
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-xl">
+      <div class="container">
+        <a class="navbar-brand" href="#inicio">Juliana Escarraga</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir el menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto align-items-xl-center">
+            <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+            <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+            <li class="nav-item"><a class="nav-link" href="#educacion">Educación</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+            <li class="nav-item"><a class="nav-link" href="https://github.com/julianaescarraga3-ops/PortafolioJulianaEscarraga" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li class="nav-item"><a class="nav-link" href="https://www.linkedin.com/in/juliana-escarraga-desarrollo-full-stack-java/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li class="nav-item mt-2 mt-xl-0 ms-xl-2">
+              <a class="btn-principal" href="mailto:julianaescarraga3@gmail.com">Escríbeme</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="seccion">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <p class="etiqueta">Bogotá, Colombia</p>
+            <h1 class="saludo">Hola, soy <strong>Juliana.</strong></h1>
+            <p class="rol mb-2">Desarrolladora web Full Stack Junior</p>
+            <p class="mb-1">Juliana Lorena Escarraga Caicedo</p>
+            <p class="medida">Combino el pensamiento analítico con la creatividad y el diseño para crear experiencias digitales funcionales, claras, intuitivas y visualmente agradables.</p>
+            <p class="mb-4">
+              <a href="tel:+573043426962">+57 304 342 6962</a>
+            </p>
+            <div class="d-flex flex-wrap gap-2">
+              <a class="btn-secundario" href="https://github.com/julianaescarraga3-ops/PortafolioJulianaEscarraga" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a class="btn-secundario" href="https://www.linkedin.com/in/juliana-escarraga-desarrollo-full-stack-java/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a class="btn-principal" href="mailto:julianaescarraga3@gmail.com">Escríbeme</a>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <img class="foto" src="img/juliana.png" width="640" height="640" alt="Juliana Lorena Escarraga Caicedo">
+          </div>
+        </div>
+      </div>
+    </section>
+
     
+    <section id="proyectos" class="seccion pt-0">
+      <div class="container">
+        <h2 class="titulo-seccion">Proyectos.</h2>
+
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <article class="proyecto">
+              <p class="etiqueta">Desarrolladora Full Stack · Octubre 2026 – En curso</p>
+              <h3>Sistema de reservas Trips Barber Club</h3>
+              <p>En un sistema de reservas web, el cual le permite a los comerciantes del gremio ofrecer a sus clientes una agenda disponible en tiempo real, para reservar las citas y los servicios más pedidos. Manteniendo orden y eficiencia para clientes y empleados.</p>
+              <ul>
+                <li>Desarrollé interfaces web con HTML, CSS y JavaScript para consultar disponibilidad, agendar, modificar y cancelar citas.</li>
+                <li>Colaboré en el desarrollo del backend con Java y Spring Boot, implementando la lógica de negocio del sistema de reservas.</li>
+                <li>Participé en la construcción de la identidad de marca para ofrecer una experiencia personalizada a clientes potenciales.</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="col-lg-4">
+            <article class="proyecto">
+              <p class="etiqueta">Desarrolladora Full Stack · Octubre 2026 – En curso</p>
+              <h3>Planner – To do list</h3>
+              <p>Mi planner es un sistema web que organiza de forma eficiente las actividades o tareas pendientes en un calendario modificable. Permite llevar el orden y equilibrio entre el trabajo, estudio y actividades extracurriculares.</p>
+            </article>
+          </div>
+
+          <div class="col-lg-4">
+            <article class="proyecto">
+              <h3>Página web para un vivero</h3>
+              <p>Desarrollo de una página web para un vivero, utilizando HTML, CSS y JavaScript. El proyecto incluye catálogo de plantas, disponibilidad de productos y lógica para mostrar el estado del negocio. Representa mi interés por crear sitios web funcionales, organizados y visualmente atractivos.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="seccion pt-0">
+      <div class="container">
+        <h2 class="titulo-seccion">Sobre mí.</h2>
+
+        <div class="medida">
+          <p>Desarrolladora web Full Stack Junior y estudiante de Ingeniería en Ciencia de Datos, con conocimientos en desarrollo frontend y backend, programación orientada a objetos y bases de datos. Manejo HTML, CSS, JavaScript, Java, Spring Boot, SQL y Git/GitHub. Me destaco por el pensamiento lógico, el aprendizaje continuo, la resolución de problemas y el trabajo en equipo, con orientación a soluciones funcionales centradas en las necesidades del usuario.</p>
+
+          <h3 class="h4 mt-4">Historia</h3>
+          <p>Encontré en el desarrollo de software y la Ciencia de Datos la oportunidad de combinar mi capacidad analítica y mi creatividad con el propósito de construir una carrera que me permita trabajar desde cualquier lugar del mundo.</p>
+
+          <h3 class="h4 mt-4">Creatividad aplicada</h3>
+          <p>Me gusta encontrar maneras diferentes de resolver problemas y combinar funcionalidad con una presentación visual atractiva. Me destaco por mi disposición para aprender, investigar y transformar ideas en proyectos que respondan a necesidades reales.</p>
+
+          <h3 class="h4 mt-4">Cómo trabajo</h3>
+          <p>Busco crear soluciones funcionales y fáciles de utilizar, con una estructura organizada y la disposición de mejorar cada proyecto a través de la investigación, la práctica y la retroalimentación.</p>
+          <p>Compromiso: asumir las responsabilidades con seriedad y buscar cumplir los objetivos acordados.</p>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="habilidades" class="seccion pt-0">
+      <div class="container">
+        <h2 class="titulo-seccion">Habilidades.</h2>
+        <ul class="habilidades mb-4">
+          <li>Java</li>
+          <li>Spring Boot</li>
+          <li>SQL</li>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>Git/GitHub</li>
+          <li>Programación orientada a objetos</li>
+          <li>SCRUM</li>
+        </ul>
+
+        <h3 class="h4">Idiomas</h3>
+        <ul class="habilidades">
+          <li>Español · Nativo</li>
+          <li>Inglés · B2</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="educacion" class="seccion pt-0">
+      <div class="container">
+        <h2 class="titulo-seccion">Educación.</h2>
+
+        <article class="bloque">
+          <p class="etiqueta">Septiembre 2026</p>
+          <h3 class="h4">Desarrollador Junior Java - Fullstack</h3>
+          <p class="mb-0">Bootcamp Generation · Fusagasugá, Colombia</p>
+        </article>
+
+        <article class="bloque">
+          <p class="etiqueta">En curso</p>
+          <h3 class="h4">Ingeniería en Ciencia de Datos</h3>
+          <p class="mb-0">Corporación Universitaria Iberoamericana · Bogotá, Colombia</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto" class="seccion pt-0">
+      <div class="container">
+        <h2 class="titulo-seccion">Contacto.</h2>
+
+        <ul class="lista-contacto mb-4">
+          <li><a href="mailto:julianaescarraga3@gmail.com">julianaescarraga3@gmail.com</a></li>
+          <li><a href="tel:+573043426962">+57 304 342 6962</a></li>
+          <li><a href="https://github.com/julianaescarraga3-ops/PortafolioJulianaEscarraga" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/juliana-escarraga-desarrollo-full-stack-java/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        </ul>
+
+        <a class="btn-principal" href="mailto:julianaescarraga3@gmail.com">Escríbeme</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="container">
+      Juliana Lorena Escarraga Caicedo · Bogotá, Colombia
+    </div>
+  </footer>
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    
+    const menu = document.querySelector("#menu");
+
+    menu.addEventListener("click", (evento) => {
+      const enlace = evento.target.closest("a");
+      if (!enlace || !menu.classList.contains("show")) return;
+
+      const href = enlace.getAttribute("href");
+      document.querySelector(".navbar-toggler").click();
+
+      if (!href.startsWith("#")) return;
+
+      evento.preventDefault();
+      setTimeout(() => {
+        document.querySelector(href).scrollIntoView();
+      }, 350);
+    });
+  </script>
 </body>
 </html>

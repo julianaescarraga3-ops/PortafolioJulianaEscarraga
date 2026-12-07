@@ -1,0 +1,230 @@
+:root {
+  --fondo: #f4f9fc;
+  --texto: #0f1b61;
+  --linea: #6000cb;
+  --relleno: #aadcec;
+  --blanco: #ffffff;
+}
+
+body {
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: "Bitter", Georgia, serif;
+  line-height: 1.6;
+}
+
+
+h1,
+h2,
+h3 {
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--texto);
+}
+
+.titulo-seccion {
+  margin-bottom: 1.5rem;
+}
+
+.titulo-seccion::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 4px;
+  margin-top: 0.75rem;
+  background: var(--relleno);
+}
+
+
+.etiqueta {
+  margin-bottom: 0.5rem;
+  font-family: system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+
+section {
+  scroll-margin-top: 5rem;
+}
+
+.seccion {
+  padding: 4.5rem 0;
+}
+
+/* ---- Menú ---- */
+
+.navbar {
+  background: var(--fondo);
+  border-bottom: 1px solid var(--relleno);
+}
+
+
+a {
+  color: var(--linea);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  color: var(--texto);
+  text-decoration: none;
+}
+
+.navbar-brand:hover,
+.nav-link {
+  color: var(--texto);
+}
+
+.navbar .nav-link {
+  padding-right: 0.55rem;
+  padding-left: 0.55rem;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+  color: var(--linea);
+}
+
+/* ---- Botones ----*/
+.btn-principal,
+.btn-secundario {
+  display: inline-block;
+  padding: 0.55rem 1rem;
+  border-radius: 12px;
+  border: 2px solid var(--linea);
+  font-family: system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.btn-principal {
+  background: var(--linea);
+  color: var(--blanco);
+}
+
+.btn-principal:hover,
+.btn-principal:focus {
+  background: var(--texto);
+  border-color: var(--texto);
+  color: var(--blanco);
+}
+
+.btn-secundario {
+  background: transparent;
+  color: var(--linea);
+}
+
+.btn-secundario:hover,
+.btn-secundario:focus {
+  background: var(--linea);
+  color: var(--blanco);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--linea);
+  outline-offset: 3px;
+}
+
+/* ---- Presentación ---- */
+
+.saludo {
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+}
+
+.saludo strong {
+  font-weight: 700;
+}
+
+.rol {
+  font-size: 1.25rem;
+}
+
+.foto {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  margin-inline: auto;
+  border: 3px solid var(--linea);
+  border-radius: 16px;
+  
+  box-shadow: 12px 12px 0 var(--relleno);
+}
+
+/* Los párrafos largos no se estiran de lado a lado. */
+.medida {
+  max-width: 40rem;
+}
+
+/* ---- Proyectos ---- */
+
+.proyecto {
+  height: 100%;
+  padding: 1.5rem;
+  background: var(--blanco);
+  border: 2px solid var(--linea);
+  border-radius: 16px;
+}
+
+.proyecto h3 {
+  margin-bottom: 0.75rem;
+}
+
+.proyecto ul {
+  margin-bottom: 0;
+  padding-left: 1.1rem;
+}
+
+/* ---- Habilidades ---- */
+.habilidades {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.habilidades li {
+  padding: 0.35rem 0.85rem;
+  border: 2px solid var(--relleno);
+  border-radius: 999px;
+  background: var(--blanco);
+}
+
+/* ---- Educación y contacto ---- */
+
+.bloque + .bloque {
+  margin-top: 1.75rem;
+}
+
+.lista-contacto {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lista-contacto li + li {
+  margin-top: 0.35rem;
+}
+
+.lista-contacto a {
+  color: var(--texto);
+  font-weight: 700;
+}
+
+.lista-contacto a:hover {
+  color: var(--linea);
+}
+
+.pie {
+  padding: 1.5rem 0 2rem;
+  border-top: 1px solid var(--relleno);
+  font-size: 0.95rem;
+}
